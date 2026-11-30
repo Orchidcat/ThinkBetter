@@ -1,24 +1,32 @@
 {
   "recentFiles": [
     {
+      "basename": "Six Math Essentials",
+      "path": "ThinkBetter/Books/Six Math Essentials.md"
+    },
+    {
       "basename": "25年总结的25个idea",
       "path": "ThinkBetter/Inbox/25年总结的25个idea.md"
+    },
+    {
+      "basename": "五条公设",
+      "path": "ThinkBetter/Inbox/五条公设.md"
+    },
+    {
+      "basename": "2026-11-13",
+      "path": "ThinkBetter/DailyNotes/2026-11-13.md"
+    },
+    {
+      "basename": "_ MOC - Books",
+      "path": "ThinkBetter/Books/_ MOC - Books.md"
     },
     {
       "basename": "25个小习惯",
       "path": "ThinkBetter/Inbox/25个小习惯.md"
     },
     {
-      "basename": "Six Math Essentials",
-      "path": "ThinkBetter/Books/Six Math Essentials.md"
-    },
-    {
       "basename": "如何阅读的方法",
       "path": "ThinkBetter/Inbox/如何阅读的方法.md"
-    },
-    {
-      "basename": "_ MOC - Books",
-      "path": "ThinkBetter/Books/_ MOC - Books.md"
     },
     {
       "basename": "Start Here",
@@ -47,10 +55,6 @@
     {
       "basename": "写作",
       "path": "ThinkBetter/Inbox/写作.md"
-    },
-    {
-      "basename": "2026-11-13",
-      "path": "ThinkBetter/DailyNotes/2026-11-13.md"
     },
     {
       "basename": "事件timing",
@@ -195,10 +199,6 @@
     {
       "basename": "未命名",
       "path": "ThinkBetter/DailyNotes/weekNotes/未命名.md"
-    },
-    {
-      "basename": "OB插件",
-      "path": "ThinkBetter/Inbox/OB插件.md"
     }
   ],
   "omittedPaths": [],
