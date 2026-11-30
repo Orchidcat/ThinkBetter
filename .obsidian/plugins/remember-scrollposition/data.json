@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "scrollInstantly": true,
+    "maxAge": 20
+  },
+  "scrollpositions": [
+    {
+      "editorRange": {
+        "from": {
+          "line": 193,
+          "ch": 1
+        },
+        "to": {
+          "line": 193,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/Six Math Essentials.md",
+      "updated": 1796020611231
+    }
+  ]
+}
