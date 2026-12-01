@@ -5,12 +5,16 @@
       "path": "ThinkBetter/Books/智人之上.md"
     },
     {
-      "basename": "history of human",
-      "path": "ThinkBetter/Books/history of human.md"
-    },
-    {
       "basename": "skin in the game",
       "path": "ThinkBetter/Books/skin in the game.md"
+    },
+    {
+      "basename": "Start Here",
+      "path": "ThinkBetter/Start Here.md"
+    },
+    {
+      "basename": "history of human",
+      "path": "ThinkBetter/Books/history of human.md"
     },
     {
       "basename": "_ MOC - Books",
@@ -23,10 +27,6 @@
     {
       "basename": "Six Math Essentials",
       "path": "ThinkBetter/Books/Six Math Essentials.md"
-    },
-    {
-      "basename": "Start Here",
-      "path": "ThinkBetter/Start Here.md"
     },
     {
       "basename": "五条公设",
