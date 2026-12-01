@@ -59,6 +59,20 @@
       },
       "path": "ThinkBetter/Books/history of human.md",
       "updated": 1796092269905
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 9,
+          "ch": 1
+        },
+        "to": {
+          "line": 9,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/智人之上.md",
+      "updated": 1796092450012
     }
   ]
 }
