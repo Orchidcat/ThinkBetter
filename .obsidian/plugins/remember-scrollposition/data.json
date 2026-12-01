@@ -31,6 +31,34 @@
       },
       "path": "ThinkBetter/Books/_ MOC - Books.md",
       "updated": 1796091493042
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/skin in the game.md",
+      "updated": 1796092069027
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 12,
+          "ch": 1
+        },
+        "to": {
+          "line": 12,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/history of human.md",
+      "updated": 1796092269905
     }
   ]
 }
