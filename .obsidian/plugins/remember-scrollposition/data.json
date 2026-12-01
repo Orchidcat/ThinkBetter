@@ -17,6 +17,20 @@
       },
       "path": "ThinkBetter/Books/Six Math Essentials.md",
       "updated": 1796088866533
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 34,
+          "ch": 1
+        },
+        "to": {
+          "line": 34,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/_ MOC - Books.md",
+      "updated": 1796091493042
     }
   ]
 }
