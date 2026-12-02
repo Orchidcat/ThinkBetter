@@ -63,16 +63,100 @@
     {
       "editorRange": {
         "from": {
-          "line": 363,
+          "line": 373,
           "ch": 1
         },
         "to": {
-          "line": 363,
+          "line": 373,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Books/智人之上.md",
-      "updated": 1796192234216
+      "updated": 1796192713512
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 36,
+          "ch": 1
+        },
+        "to": {
+          "line": 36,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/DailyNotes/2022-04-27.md",
+      "updated": 1796192728540
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 37,
+          "ch": 1
+        },
+        "to": {
+          "line": 37,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/100种心智模型/地图不是领土.md",
+      "updated": 1796192733721
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 19,
+          "ch": 1
+        },
+        "to": {
+          "line": 19,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/100种心智模型/对激励的偏见.md",
+      "updated": 1796192735740
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 66,
+          "ch": 1
+        },
+        "to": {
+          "line": 66,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/100种心智模型/嫉妒与妒忌.md",
+      "updated": 1796192747349
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 16,
+          "ch": 1
+        },
+        "to": {
+          "line": 16,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/纳瓦尔宝典.md",
+      "updated": 1796192749870
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 7,
+          "ch": 1
+        },
+        "to": {
+          "line": 7,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/如何荒废？.md",
+      "updated": 1796192762770
     }
   ]
 }

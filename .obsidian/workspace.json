@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Books/智人之上.md",
+                "file": "ThinkBetter/Inbox/如何荒废？.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "智人之上"
+              "title": "如何荒废？"
             }
           }
         ]
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "24.",
+                "query": "芒格",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -92,8 +92,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2d2416ff74756deb",
@@ -124,7 +123,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ThinkBetter/Books/智人之上.md",
+                "file": "ThinkBetter/Inbox/如何荒废？.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,8 +180,13 @@
   },
   "active": "9d8687e30e07a491",
   "lastOpenFiles": [
-    "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
+    "ThinkBetter/Books/纳瓦尔宝典.md",
+    "ThinkBetter/Books/100种心智模型/嫉妒与妒忌.md",
+    "ThinkBetter/Books/100种心智模型/对激励的偏见.md",
+    "ThinkBetter/Books/100种心智模型/地图不是领土.md",
+    "ThinkBetter/DailyNotes/2022-04-27.md",
     "ThinkBetter/Books/智人之上.md",
+    "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
     "ThinkBetter/Sources/Pasted image 20261202101644.png",
     "ThinkBetter/Books/_ MOC - Books.md",
     "Clippings/The cost of misdiagnosing a performance problem.md",
@@ -208,10 +212,6 @@
     "ThinkBetter/人纪/大气.md",
     "ThinkBetter/Work/SQL Server TOC.md",
     "ThinkBetter/Inbox/sqlite MOC.md",
-    "ThinkBetter/Inbox/反直觉.md",
-    "ThinkBetter/Areas/PKM/GTD.md",
-    "ThinkBetter/Inbox/学习方法.md",
-    "ThinkBetter/Inbox/什么是自学.md",
     "Thinkbetter/Excalidraw/Img/Possible Futures",
     "Thinkbetter/Excalidraw/Img/Pasted Image 20250619161311_888.png",
     "Thinkbetter/Excalidraw/Img/Pasted image 20250619140319.png",
