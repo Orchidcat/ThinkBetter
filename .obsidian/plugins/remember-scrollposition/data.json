@@ -157,6 +157,20 @@
       },
       "path": "ThinkBetter/Inbox/如何荒废？.md",
       "updated": 1796192762770
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 31,
+          "ch": 1
+        },
+        "to": {
+          "line": 31,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/事件timing.md",
+      "updated": 1796198009050
     }
   ]
 }
