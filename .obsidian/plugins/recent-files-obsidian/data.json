@@ -1,12 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "Qwen",
-      "path": "ThinkBetter/Inbox/Qwen.md"
+      "basename": "AI",
+      "path": "ThinkBetter/Inbox/AI.md"
+    },
+    {
+      "basename": "_ MOC - Books",
+      "path": "ThinkBetter/Books/_ MOC - Books.md"
     },
     {
       "basename": "Start Here",
       "path": "ThinkBetter/Start Here.md"
+    },
+    {
+      "basename": "Qwen",
+      "path": "ThinkBetter/Inbox/Qwen.md"
     },
     {
       "basename": "如何荒废？",
@@ -43,10 +51,6 @@
     {
       "basename": "When Everyone Knows That Everyone Knows",
       "path": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md"
-    },
-    {
-      "basename": "_ MOC - Books",
-      "path": "ThinkBetter/Books/_ MOC - Books.md"
     },
     {
       "basename": "skin in the game",
@@ -195,10 +199,6 @@
     {
       "basename": "how minds change",
       "path": "ThinkBetter/Books/how minds change.md"
-    },
-    {
-      "basename": "2024-04-30",
-      "path": "ThinkBetter/DailyNotes/2024-04-30.md"
     }
   ],
   "omittedPaths": [],

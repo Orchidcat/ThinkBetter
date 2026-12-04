@@ -21,16 +21,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 63,
+          "line": 54,
           "ch": 1
         },
         "to": {
-          "line": 63,
+          "line": 54,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Books/_ MOC - Books.md",
-      "updated": 1796172827250
+      "updated": 1796353047074
     },
     {
       "editorRange": {
@@ -185,6 +185,34 @@
       },
       "path": "ThinkBetter/Inbox/Qwen.md",
       "updated": 1796351490414
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 8,
+          "ch": 1
+        },
+        "to": {
+          "line": 8,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Start Here.md",
+      "updated": 1796353018234
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/AI.md",
+      "updated": 1796353033577
     }
   ]
 }
