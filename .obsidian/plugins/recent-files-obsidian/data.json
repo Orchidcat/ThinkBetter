@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Qwen",
+      "path": "ThinkBetter/Inbox/Qwen.md"
+    },
+    {
       "basename": "Start Here",
       "path": "ThinkBetter/Start Here.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "2024-04-30",
       "path": "ThinkBetter/DailyNotes/2024-04-30.md"
-    },
-    {
-      "basename": "2022-06-23",
-      "path": "ThinkBetter/DailyNotes/2022-06-23.md"
     }
   ],
   "omittedPaths": [],

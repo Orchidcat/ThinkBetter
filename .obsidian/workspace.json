@@ -38,6 +38,21 @@
             }
           },
           {
+            "id": "e878aa09b0d261b2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ThinkBetter/Inbox/Qwen.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Qwen"
+            }
+          },
+          {
             "id": "2fc5b61ecc334071",
             "type": "leaf",
             "state": {
@@ -53,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -210,11 +225,12 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "69edc1eb332bd150",
+  "active": "e878aa09b0d261b2",
   "lastOpenFiles": [
+    "ThinkBetter/Start Here.md",
+    "ThinkBetter/Inbox/Qwen.md",
     "ThinkBetter/Inbox/如何荒废？.md",
     "ThinkBetter/Books/智人之上.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Books/纳瓦尔宝典.md",
     "ThinkBetter/Books/100种心智模型/嫉妒与妒忌.md",
     "ThinkBetter/Books/100种心智模型/对激励的偏见.md",
@@ -243,7 +259,6 @@
     "ThinkBetter/人纪/001 @MOC中医.md",
     "ThinkBetter/人纪/泌尿道路.md",
     "ThinkBetter/人纪/大气.md",
-    "ThinkBetter/Work/SQL Server TOC.md",
     "Thinkbetter/Excalidraw/Img/Possible Futures",
     "Thinkbetter/Excalidraw/Img/Pasted Image 20250619161311_888.png",
     "Thinkbetter/Excalidraw/Img/Pasted image 20250619140319.png",
