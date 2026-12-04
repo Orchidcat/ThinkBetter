@@ -213,6 +213,20 @@
       },
       "path": "ThinkBetter/Inbox/AI.md",
       "updated": 1796353033577
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 94,
+          "ch": 1
+        },
+        "to": {
+          "line": 94,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/DailyNotes/2026-12-04.md",
+      "updated": 1796353531814
     }
   ]
 }
