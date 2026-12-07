@@ -53,7 +53,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -210,10 +210,10 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "3150137d9d1f21bd",
+  "active": "b9f29f2460f3cee8",
   "lastOpenFiles": [
-    "ThinkBetter/Inbox/BPE Tokenizer.md",
     "ThinkBetter/Inbox/how to train your gpt.md",
+    "ThinkBetter/Inbox/BPE Tokenizer.md",
     "ThinkBetter/Books/100种心智模型/框架.md",
     "Thinkbetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
     "ThinkBetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
