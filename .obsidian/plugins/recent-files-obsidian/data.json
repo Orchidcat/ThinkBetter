@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Attention",
+      "path": "ThinkBetter/Inbox/Attention.md"
+    },
+    {
       "basename": "how to train your gpt",
       "path": "ThinkBetter/Inbox/how to train your gpt.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Tasks",
       "path": "ThinkBetter/Tasks.md"
-    },
-    {
-      "basename": "未命名 13",
-      "path": "ThinkBetter/Inbox/未命名 13.md"
     }
   ],
   "omittedPaths": [],

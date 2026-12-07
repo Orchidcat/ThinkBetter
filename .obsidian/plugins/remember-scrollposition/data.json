@@ -231,16 +231,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 11,
+          "line": 14,
           "ch": 1
         },
         "to": {
-          "line": 11,
+          "line": 14,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/how to train your gpt.md",
-      "updated": 1796628668788
+      "updated": 1796628787759
     },
     {
       "editorRange": {
@@ -283,6 +283,20 @@
       },
       "path": "ThinkBetter/Inbox/BPE Tokenizer.md",
       "updated": 1796628653584
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 3,
+          "ch": 1
+        },
+        "to": {
+          "line": 3,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/Attention.md",
+      "updated": 1796629063855
     }
   ]
 }
