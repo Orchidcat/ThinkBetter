@@ -5,6 +5,10 @@
       "path": "ThinkBetter/Inbox/how to train your gpt.md"
     },
     {
+      "basename": "Drawing 2026-12-07 14.27.52.excalidraw",
+      "path": "Thinkbetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md"
+    },
+    {
       "basename": "Start Here",
       "path": "ThinkBetter/Start Here.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Template - 心智模型",
       "path": "ThinkBetter/Templates/Template - 心智模型.md"
-    },
-    {
-      "basename": "Template - 读书",
-      "path": "ThinkBetter/Templates/Template - 读书.md"
     }
   ],
   "omittedPaths": [],
