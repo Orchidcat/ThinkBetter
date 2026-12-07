@@ -189,16 +189,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 8,
+          "line": 3,
           "ch": 1
         },
         "to": {
-          "line": 8,
+          "line": 3,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Start Here.md",
-      "updated": 1796353018234
+      "updated": 1796619167196
     },
     {
       "editorRange": {
@@ -217,16 +217,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 94,
+          "line": 30,
           "ch": 1
         },
         "to": {
-          "line": 94,
+          "line": 30,
           "ch": 1
         }
       },
       "path": "ThinkBetter/DailyNotes/2026-12-04.md",
-      "updated": 1796353531814
+      "updated": 1796373618925
     }
   ]
 }
