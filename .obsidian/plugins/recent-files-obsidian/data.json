@@ -1,12 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "BPE Tokenizer",
-      "path": "ThinkBetter/Inbox/BPE Tokenizer.md"
+      "basename": "Embedding",
+      "path": "ThinkBetter/Inbox/Embedding.md"
     },
     {
       "basename": "how to train your gpt",
       "path": "ThinkBetter/Inbox/how to train your gpt.md"
+    },
+    {
+      "basename": "BPE Tokenizer",
+      "path": "ThinkBetter/Inbox/BPE Tokenizer.md"
     },
     {
       "basename": "Drawing 2026-12-07 14.27.52.excalidraw",
@@ -195,10 +199,6 @@
     {
       "basename": "Template - 日记",
       "path": "ThinkBetter/Templates/Template - 日记.md"
-    },
-    {
-      "basename": "Template - 日记 - week - summary",
-      "path": "ThinkBetter/Templates/Template - 日记 - week - summary.md"
     }
   ],
   "omittedPaths": [],

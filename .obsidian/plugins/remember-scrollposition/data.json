@@ -241,6 +241,20 @@
       },
       "path": "ThinkBetter/Inbox/how to train your gpt.md",
       "updated": 1796625952178
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 3,
+          "ch": 1
+        },
+        "to": {
+          "line": 3,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/Embedding.md",
+      "updated": 1796626669198
     }
   ]
 }
