@@ -11,7 +11,8 @@ FFN：注意力本质上是一种线性组合（对 value 加权求和），FFN 
 
 
 
-PyTorch 是我们用来搭神经网络的框架；
+PyTorch 是我们用来搭神经网络的框架；（还有TensorFlow，JAX，MLX 是苹果为silicon专门优化）
+
 
 
 
