@@ -227,6 +227,20 @@
       },
       "path": "ThinkBetter/DailyNotes/2026-12-04.md",
       "updated": 1796373618925
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 5,
+          "ch": 1
+        },
+        "to": {
+          "line": 5,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/how to train your gpt.md",
+      "updated": 1796619197028
     }
   ]
 }

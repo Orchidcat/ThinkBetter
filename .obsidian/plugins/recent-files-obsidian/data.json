@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "how to train your gpt",
+      "path": "ThinkBetter/Inbox/how to train your gpt.md"
+    },
+    {
       "basename": "Start Here",
       "path": "ThinkBetter/Start Here.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Template - 读书",
       "path": "ThinkBetter/Templates/Template - 读书.md"
-    },
-    {
-      "basename": "神经科学教给我的9个好用小技巧",
-      "path": "ThinkBetter/Inbox/神经科学教给我的9个好用小技巧.md"
     }
   ],
   "omittedPaths": [],
