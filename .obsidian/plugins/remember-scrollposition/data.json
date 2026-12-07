@@ -231,16 +231,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 6,
+          "line": 3,
           "ch": 1
         },
         "to": {
-          "line": 6,
+          "line": 3,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/how to train your gpt.md",
-      "updated": 1796625261466
+      "updated": 1796625805290
     }
   ]
 }
