@@ -231,30 +231,58 @@
     {
       "editorRange": {
         "from": {
-          "line": 6,
+          "line": 11,
           "ch": 1
         },
         "to": {
-          "line": 6,
+          "line": 11,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/how to train your gpt.md",
-      "updated": 1796628292051
+      "updated": 1796628668788
     },
     {
       "editorRange": {
         "from": {
-          "line": 4,
+          "line": 8,
           "ch": 1
         },
         "to": {
-          "line": 4,
+          "line": 8,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/Embedding.md",
-      "updated": 1796628269530
+      "updated": 1796628601624
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 5,
+          "ch": 1
+        },
+        "to": {
+          "line": 5,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
+      "updated": 1796628617352
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/BPE Tokenizer.md",
+      "updated": 1796628653584
     }
   ]
 }
