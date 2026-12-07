@@ -1,16 +1,20 @@
 {
   "recentFiles": [
     {
+      "basename": "how to train your gpt",
+      "path": "ThinkBetter/Inbox/how to train your gpt.md"
+    },
+    {
+      "basename": "RoPE 旋转位置编码",
+      "path": "ThinkBetter/Inbox/RoPE 旋转位置编码.md"
+    },
+    {
       "basename": "Embedding",
       "path": "ThinkBetter/Inbox/Embedding.md"
     },
     {
       "basename": "BPE Tokenizer",
       "path": "ThinkBetter/Inbox/BPE Tokenizer.md"
-    },
-    {
-      "basename": "how to train your gpt",
-      "path": "ThinkBetter/Inbox/how to train your gpt.md"
     },
     {
       "basename": "Drawing 2026-12-07 14.27.52.excalidraw",
@@ -195,10 +199,6 @@
     {
       "basename": "未命名 13",
       "path": "ThinkBetter/Inbox/未命名 13.md"
-    },
-    {
-      "basename": "Template - 日记",
-      "path": "ThinkBetter/Templates/Template - 日记.md"
     }
   ],
   "omittedPaths": [],

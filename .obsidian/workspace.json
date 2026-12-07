@@ -28,13 +28,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Inbox/Embedding.md",
+                "file": "ThinkBetter/Inbox/how to train your gpt.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Embedding"
+              "title": "how to train your gpt"
+            }
+          },
+          {
+            "id": "0a2bb8a5be9a730c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "RoPE 旋转位置编码"
             }
           },
           {
@@ -212,9 +227,10 @@
   },
   "active": "3150137d9d1f21bd",
   "lastOpenFiles": [
-    "ThinkBetter/Inbox/BPE Tokenizer.md",
-    "ThinkBetter/Inbox/Embedding.md",
+    "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
     "ThinkBetter/Inbox/how to train your gpt.md",
+    "ThinkBetter/Inbox/Embedding.md",
+    "ThinkBetter/Inbox/BPE Tokenizer.md",
     "ThinkBetter/Books/100种心智模型/框架.md",
     "Thinkbetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
     "ThinkBetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
@@ -256,7 +272,6 @@
     "Thinkbetter/Excalidraw/Cropped",
     "Thinkbetter/Excalidraw/Dieter Rams.excalidraw.md",
     "Thinkbetter/Excalidraw/Drawing 2025-09-01 15.47.01.excalidraw.md",
-    "Thinkbetter/Excalidraw/Book on a page",
-    "ThinkBetter/Start Here.md"
+    "Thinkbetter/Excalidraw/Book on a page"
   ]
 }
