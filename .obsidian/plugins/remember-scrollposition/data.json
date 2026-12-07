@@ -245,16 +245,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 3,
+          "line": 22,
           "ch": 1
         },
         "to": {
-          "line": 3,
+          "line": 22,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/Embedding.md",
-      "updated": 1796626669198
+      "updated": 1796628006865
     }
   ]
 }
