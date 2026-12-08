@@ -236,3 +236,59 @@ AdamW 是训练语言模型的标准优化器，GPT-3 用它训练，LLaMA 用�
 
 
 ### 训练循环，全部串起来
+
+```python
+for step in range(max_steps):
+    # 1. 取一批文本
+    batch = next(dataloader)
+    input_ids, target_ids = batch
+
+    # 2. 前向传播
+    with autocast(use_amp):
+        logits = model(input_ids)
+        loss = cross_entropy(logits, target_ids)
+
+    # 3. 反向传播
+    loss.backward()
+
+    # 4. 梯度裁剪
+    clip_grad_norm(model.parameters(), max_norm=1.0)
+
+    # 5. 更新权重
+    optimizer.step()
+    optimizer.zero_grad()
+
+    # 6. 更新学习率
+    scheduler.step()
+
+    # 7. 打印进度
+    if step % 100 == 0:
+        print(f"Step {step}: loss = {loss.item():.4f}")
+```
+
+七步，重复几千甚至几百万次。每重复一次，loss 小一点，模型好一点。重复得够多，模型就能写出连贯的文字。
+
+五十万步之后，模型写出的段落大多连贯了。它仍然会犯错：会编造事实，会车轱辘话来回说。但它已经抓住了英语结构里相当可观的一部分，而这一切都来自几十亿次"预测下一个词"。
+
+
+### 生成文本，模型开口说话
+
+模型训练好了，我们想让它写点东西。先给它一段开头，叫提示词（prompt）。模型读完提示词，预测后面的第一个词；再把提示词加上这个词，预测第二个词；一直重复，直到生成了足够的文本，或者预测出了"文本结束"token。
+
+采样参数控制模型怎么选下一个 token。不设任何参数的话，模型永远选概率最高的那一个，输出是确定的，而且经常重复：同样的提示词永远得到同样的结果，模型会在常见短语里打转。
+
+温度（temperature）加入随机性：在 softmax 之前，把 logits 除以一个数。温度低，分布更尖，最高的 token 拿到更多概率，输出集中、可预测；温度高，分布更平，不太可能的 token 也有机会，输出更有创意、更难预测。
+
+top-k 把选择限制在概率最高的 k 个 token 里，其余的概率全部设为 0，这样模型永远不会选到完全荒谬的 token。常用值是 50，砍掉排在后面的 50207 个 token，同时保留足够的多样性。
+
+top-p 是 top-k 的自适应版本。它不是固定保留 k 个，而是保留累积概率超过 p 的最少的那些 token。模型很有把握时，可能只留三个；不太确定时，可能留五百个。每一步都随着模型的把握程度自动调整。
+
+这三个参数合在一起，让我们能精细地控制输出。同一个模型既能写技术文档、又能写诗，靠的就是它们：模型给出概率，参数决定怎么从中采样。
+
+### KV Cache，让生成变快
+
+最朴素的生成循环很慢：每加一个新 token，都从头把整个序列重算一遍。加入第 501 个 token 时，第 500 个 token 已经被处理过 499 次了。大部分计算都是重复的，因为加入第 501 个 token 时，前 500 个 token 的 Key 和 Value 根本没变。
+
+KV cache 消除了这种重复。我们把已经处理过的每个 token 的 Key 和 Value 存起来，来了新 token，就只算它的 Key 和 Value，追加到缓存里，旧 token 的什么都不用重算。
+
+
