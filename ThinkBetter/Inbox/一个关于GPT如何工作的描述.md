@@ -96,3 +96,55 @@ x = x + ffn(norm(x))
 
 ### 完整的模型，把零件装起来
 
+```python
+class GPT(nn.Module):
+    def __init__(self, config):
+        self.token_embedding = nn.Embedding(vocab_size, d_model)  # 第 4 部分
+        self.layers = nn.ModuleList([
+            TransformerBlock(d_model, num_heads)  # 第 6～9 部分
+            for _ in range(num_layers)
+        ])
+        self.final_norm = RMSNorm(d_model)  # 第 7 部分
+        self.lm_head = nn.Linear(d_model, vocab_size)  # 输出投影
+
+    def forward(self, input_ids):
+        # 第 4 部分：嵌入 token
+        x = self.token_embedding(input_ids)  # [batch, seq, 768]
+
+        # 第 6～9 部分：穿过各个 Transformer 块
+        for layer in self.layers:
+            x = layer(x)  # 每块包含注意力 + FFN + 残差
+
+        # 第 7 部分：最后再归一化一次
+        x = self.final_norm(x)
+
+        # 输出：投影到词表
+        logits = self.lm_head(x)  # [batch, seq, 50257]
+        return logits
+```
+
+模型的输入是一批 token 序列。对每个序列的每个位置，它输出 50257 个分数，每个可能的下一个 token 一个。分数最高的 token，就是模型对下一个词的预测。
+
+
+### 输出，从向量到词
+
+模型的最后一层把 768 维投影到 50257 维，就是一个简单的线性变换：乘以一个 768 × 50257 的权重矩阵。
+
+```
+logits = x @ W_lm_head  # [batch, seq, 768] @ [768, 50257] = [batch, seq, 50257]
+```
+
+这 50257 个数叫 logits，是没有归一化的分数。分数越高，模型越觉得这个 token 可能出现。它们还不是概率，因为加起来不等于 1，而且有的可能是负数。
+
+要把 logits 变成概率，就做 softmax：
+
+概率矩阵的每一行加起来都等于 1。第 i 行第 j 列，是模型在看到输入的前 i+1 个 token 之后，估计下一个是 token j 的概率。
+
+模型输出的不是一个 token，而是全部 50257 个 token 上的一个概率分布。训练时，我们拿这个分布和真实的下一个 token 比较；生成时，我们从这个分布里采样，选出下一个词。
+
+
+### 损失，衡量错得有多离谱
+
+训练需要一个数字来告诉我们模型预测得好不好，越低越好，这个数字叫损失（loss）。
+
+我们用交叉熵损失，它衡量模型预测的概率和真实的下一个 token 之间的差距。
