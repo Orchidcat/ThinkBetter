@@ -297,6 +297,20 @@
       },
       "path": "ThinkBetter/Inbox/Attention.md",
       "updated": 1796694553603
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 6,
+          "ch": 1
+        },
+        "to": {
+          "line": 6,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md",
+      "updated": 1796696927846
     }
   ]
 }

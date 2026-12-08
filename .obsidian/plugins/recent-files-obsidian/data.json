@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "一个关于GPT如何工作的描述",
+      "path": "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md"
+    },
+    {
       "basename": "how to train your gpt",
       "path": "ThinkBetter/Inbox/how to train your gpt.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "The Rape of Nanking - The Forgotten Holocaust of World War II",
       "path": "ThinkBetter/Books/The Rape of Nanking - The Forgotten Holocaust of World War II.md"
-    },
-    {
-      "basename": "Tasks",
-      "path": "ThinkBetter/Tasks.md"
     }
   ],
   "omittedPaths": [],
