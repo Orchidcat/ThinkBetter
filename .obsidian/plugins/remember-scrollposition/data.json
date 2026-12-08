@@ -301,16 +301,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 6,
+          "line": 16,
           "ch": 1
         },
         "to": {
-          "line": 6,
+          "line": 16,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md",
-      "updated": 1796696927846
+      "updated": 1796697278872
     }
   ]
 }
