@@ -198,7 +198,7 @@
         }
       },
       "path": "ThinkBetter/Start Here.md",
-      "updated": 1796690422965
+      "updated": 1796694600775
     },
     {
       "editorRange": {
@@ -212,7 +212,7 @@
         }
       },
       "path": "ThinkBetter/Inbox/AI.md",
-      "updated": 1796353033577
+      "updated": 1796694601484
     },
     {
       "editorRange": {
@@ -268,7 +268,7 @@
         }
       },
       "path": "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
-      "updated": 1796628617352
+      "updated": 1796694611549
     },
     {
       "editorRange": {
@@ -287,16 +287,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 8,
+          "line": 1,
           "ch": 1
         },
         "to": {
-          "line": 8,
+          "line": 1,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Inbox/Attention.md",
-      "updated": 1796690524184
+      "updated": 1796694553603
     }
   ]
 }
