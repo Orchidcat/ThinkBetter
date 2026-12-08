@@ -83,7 +83,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -240,11 +240,11 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "3150137d9d1f21bd",
+  "active": "fd25ddd8ff66db59",
   "lastOpenFiles": [
+    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
     "ThinkBetter/Inbox/Attention.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/how to train your gpt.md",
     "ThinkBetter/Inbox/BPE Tokenizer.md",
     "ThinkBetter/Inbox/Embedding.md",
