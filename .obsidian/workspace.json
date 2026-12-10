@@ -88,13 +88,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Start Here.md",
+                "file": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Start Here"
+              "title": "When Everyone Knows That Everyone Knows"
             }
           }
         ],
@@ -257,6 +257,8 @@
   },
   "active": "104cafa238094bdb",
   "lastOpenFiles": [
+    "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
+    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/Embedding.md",
     "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md",
     "ThinkBetter/Inbox/how to train your gpt.md",
@@ -264,7 +266,6 @@
     "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
     "ThinkBetter/Inbox/Attention.md",
     "ThinkBetter/Inbox/AI.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Books/100种心智模型/框架.md",
     "Thinkbetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
     "ThinkBetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
@@ -300,7 +301,6 @@
     "Thinkbetter/Excalidraw/kicad 流程.excalidraw.md",
     "Thinkbetter/Excalidraw/Img",
     "Thinkbetter/Excalidraw/example",
-    "Thinkbetter/Excalidraw/Drawing 2026-11-13 14.17.17.excalidraw.md",
     "Thinkbetter/Excalidraw/Cropped",
     "Thinkbetter/Excalidraw/Book on a page"
   ]

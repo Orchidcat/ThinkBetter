@@ -311,6 +311,20 @@
       },
       "path": "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md",
       "updated": 1796701040467
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 20,
+          "ch": 1
+        },
+        "to": {
+          "line": 20,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
+      "updated": 1796867256363
     }
   ]
 }
