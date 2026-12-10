@@ -325,6 +325,34 @@
       },
       "path": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
       "updated": 1796867841116
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 2,
+          "ch": 1
+        },
+        "to": {
+          "line": 2,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/章法.md",
+      "updated": 1796875841234
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 2,
+          "ch": 1
+        },
+        "to": {
+          "line": 2,
+          "ch": 1
+        }
+      },
+      "path": "书法 MOC.md",
+      "updated": 1796875853452
     }
   ]
 }

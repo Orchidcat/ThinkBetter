@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "书法 MOC",
+      "path": "书法 MOC.md"
+    },
+    {
       "basename": "章法",
       "path": "ThinkBetter/Inbox/章法.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "哲学与人生",
       "path": "ThinkBetter/Books/哲学与人生.md"
-    },
-    {
-      "basename": "数学的六要素",
-      "path": "ThinkBetter/Inbox/数学的六要素.md"
     }
   ],
   "omittedPaths": [],
