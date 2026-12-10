@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Start Here",
+      "path": "ThinkBetter/Start Here.md"
+    },
+    {
       "basename": "一个关于GPT如何工作的描述",
       "path": "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md"
     },
@@ -23,10 +27,6 @@
     {
       "basename": "AI",
       "path": "ThinkBetter/Inbox/AI.md"
-    },
-    {
-      "basename": "Start Here",
-      "path": "ThinkBetter/Start Here.md"
     },
     {
       "basename": "Embedding",
