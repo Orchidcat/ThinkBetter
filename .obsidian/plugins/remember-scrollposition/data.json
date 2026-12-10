@@ -315,16 +315,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 20,
+          "line": 25,
           "ch": 1
         },
         "to": {
-          "line": 20,
+          "line": 25,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
-      "updated": 1796867256363
+      "updated": 1796867841116
     }
   ]
 }
