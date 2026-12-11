@@ -31,7 +31,6 @@
   "obsidian-enhancing-mindmap",
   "obsidian-emoji-toolbar",
   "editor-width-slider",
-  "dataview",
   "calendar",
   "better-word-count",
   "auto-note-mover",
@@ -39,5 +38,6 @@
   "obsidian-admonition",
   "notebook-navigator",
   "remember-scrollposition",
-  "obsidian-outliner"
+  "obsidian-outliner",
+  "dataview"
 ]
