@@ -267,11 +267,13 @@
   "prioritizeColoredFileTags": true,
   "showFileTagAncestors": false,
   "showFileTagsInCompactMode": false,
+  "fileTagClickSelectsTag": true,
   "showFileProperties": true,
   "colorFileProperties": true,
   "prioritizeColoredFileProperties": true,
   "showFilePropertiesInCompactMode": false,
   "showPropertiesOnSeparateRows": false,
+  "filePropertyClickSelectsProperty": true,
   "enablePropertyInternalLinks": true,
   "enablePropertyExternalLinks": true,
   "textCountDisplay": "none",
@@ -540,7 +542,7 @@
     "#404040",
     "#404040"
   ],
-  "lastShownVersion": "3.5.3",
+  "lastShownVersion": "3.6.1",
   "rootTagOrder": [],
   "rootPropertyOrder": []
 }

@@ -5346,23 +5346,40 @@ button.nn-navigation-calendar-day {
     align-items: center;
 }
 
-.nn-list-group-header-folder-segment {
+/* Parent folders get the width the closest folder leaves and shrink to nothing when it needs all of it.
+   The base direction is reversed from the interface (rtl-support.css flips it in RTL), which moves the
+   overflow and its ellipsis to the start of the path, so the folders nearest the closest folder stay visible. */
+.nn-list-group-header-path-parents {
     flex: 0 1 auto;
     min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
+    direction: rtl;
 }
 
-.nn-list-group-header-folder-segment:not(:last-child) {
-    flex-shrink: 0;
+/* Restores the interface direction inside the reversed span; without the isolate, the bidi algorithm
+   would lay the folders and separators out right to left. */
+.nn-list-group-header-path-parents-content {
+    direction: ltr;
+    unicode-bidi: isolate;
 }
 
-.nn-list-group-header-folder-segment:last-child {
-    flex: 1 1 auto;
+/* Isolates each folder name, as the flex items did before, so a name in a right-to-left script
+   cannot merge with its neighbors across a separator and swap places with them. */
+.nn-list-group-header-path-parents-content .nn-list-group-header-folder-segment {
+    unicode-bidi: isolate;
+}
+
+/* The closest folder never shrinks before the parent folders; it ends in an ellipsis only when it alone
+   is wider than the header. */
+.nn-list-group-header-path > .nn-list-group-header-folder-segment {
+    flex: 0 0 auto;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .nn-list-group-header-path-separator {
-    flex: 0 0 auto;
     padding-inline: 4px;
 }
 
@@ -6601,7 +6618,7 @@ body.nn-resizing {
     margin-bottom: 16px;
 }
 
-/* Release banner image */
+/* Release banner image or video */
 .nn-whats-new-banner {
     position: relative;
     display: block;
@@ -6620,7 +6637,7 @@ body.nn-resizing {
     outline-offset: 2px;
 }
 
-.nn-whats-new-banner-image {
+.nn-whats-new-banner-media {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -6628,29 +6645,8 @@ body.nn-resizing {
     object-fit: cover;
 }
 
-/* Release video */
-.nn-whats-new-video-frame {
-    position: relative;
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
-    border-radius: 8px;
-    background: var(--background-secondary);
-    border: 1px solid var(--background-modifier-border);
-    margin-bottom: 12px;
-}
-
-.nn-whats-new-video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    background: #000000;
-}
-
-.nn-whats-new-video-open {
+/* Marks a linked banner; the whole banner is the link */
+.nn-whats-new-banner-link-icon {
     position: absolute;
     top: 8px;
     right: 8px;
@@ -6665,20 +6661,9 @@ body.nn-resizing {
     border: 1px solid var(--background-modifier-border);
     border-radius: 6px;
     opacity: 0.9;
-    text-decoration: none;
 }
 
-.nn-whats-new-video-open:hover {
-    color: var(--text-normal);
-    background: var(--background-secondary);
-}
-
-.nn-whats-new-video-open:focus-visible {
-    outline: 2px solid var(--interactive-accent);
-    outline-offset: 2px;
-}
-
-.nn-whats-new-video-open svg {
+.nn-whats-new-banner-link-icon svg {
     width: 16px;
     height: 16px;
 }
@@ -8334,7 +8319,7 @@ button.nn-youtube-button svg {
 /* The three lines are centered on each other, and the column is only as wide as its widest line, so the
    group centers as a whole. Their spacing is set per line rather than
    with a gap, so the space from each line's baseline to the next line's capitals comes out equal (the
-   wordmark line is read by its text, not by the tile that hangs below it), and the padding puts as much
+   wordmark line is read by its text, not by the bird that reaches below it), and the padding puts as much
    space above the wordmark as below the subtext's baseline. */
 .nn-markdownpoint-copy {
     display: flex;
@@ -8346,10 +8331,7 @@ button.nn-youtube-button svg {
     text-align: center;
 }
 
-/* The wordmark, the credit and the link icon, always on one line so the banner keeps its height. The
-   credit in every language fits from a banner about 330px wide on phones; below that it ends in an
-   ellipsis and the icon stays. The spacing is set per item because the icon sits closer to the credit
-   than the credit to the wordmark. */
+/* The wordmark and the link icon, always on one line so the banner keeps its height */
 .nn-markdownpoint-brand {
     display: flex;
     align-items: center;
@@ -8367,32 +8349,27 @@ button.nn-youtube-button svg {
     height: 17px;
 }
 
-.nn-markdownpoint-credit {
-    min-width: 0;
-    margin-inline-start: 7px;
-    overflow: hidden;
-    color: var(--nn-markdownpoint-muted);
-    font-size: 12px;
-    line-height: 17px;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-}
-
-/* Obsidian sizes the icon's SVG from --icon-size and mirrors it in right-to-left languages. The size
-   matches the height of the credit's capitals. */
+/* Obsidian sizes the icon's SVG from --icon-size and mirrors it in right-to-left languages */
 .nn-markdownpoint-link-icon {
     --icon-size: 11px;
     --icon-stroke: 2px;
     display: flex;
     flex: none;
-    margin-inline-start: 3px;
+    margin-inline-start: 5px;
     color: var(--nn-markdownpoint-muted);
 }
 
+/* Beside the file and slide, the headline and subtext shrink with the room they have instead of wrapping
+   onto a second line, which would make the banner taller. 286px is the strip's inline padding (32px), its
+   gap (28px) and the visual (226px). The divisors, 20.5em and 24.7em, are just over the widest headline and
+   subtext of any language in the system interface fonts (20.0em and 24.3em in Segoe UI), so every line fits
+   on one line. The line heights stay those of the full-size text, which keeps the height fixed. An
+   interface font wider than the divisors allow, such as Verdana, wraps instead of running into the slide.
+   The shrinking sizes are in the @supports block below, so iOS 15 keeps the fixed sizes. */
 .nn-markdownpoint-headline {
     font-size: 15px;
     font-weight: var(--font-bold);
-    line-height: 1.2;
+    line-height: calc(15px * 1.2);
     letter-spacing: -0.015em;
     text-wrap: balance;
 }
@@ -8406,7 +8383,7 @@ button.nn-youtube-button svg {
     margin-top: 5px;
     color: var(--nn-markdownpoint-muted);
     font-size: 12px;
-    line-height: 1.35;
+    line-height: calc(12px * 1.35);
     text-wrap: balance;
 }
 
@@ -8420,27 +8397,44 @@ button.nn-youtube-button svg {
     height: 20px;
 }
 
-.is-mobile .nn-markdownpoint-credit {
-    margin-inline-start: 8px;
-    font-size: 14px;
-    line-height: 20px;
-}
-
 .is-mobile .nn-markdownpoint-link-icon {
     --icon-size: 13px;
 }
 
 .is-mobile .nn-markdownpoint-headline {
     font-size: 18px;
+    line-height: calc(18px * 1.2);
 }
 
 .is-mobile .nn-markdownpoint-subtext {
     margin-top: 4.5px;
     font-size: 14px;
+    line-height: calc(14px * 1.35);
 }
 
-/* Every line of every language fits on one line beside the file and slide from about 560px; medium
-   panes drop the file and keep the slide, so the lines still fit without wrapping */
+/* iOS 15's WebKit has no container units, so it skips this block and keeps the fixed sizes above. The block
+   comes after the fixed sizes so its own sizes win, and before the container queries so theirs win
+   in narrower panes. */
+@supports (width: 1cqi) {
+    .nn-markdownpoint-headline {
+        font-size: min(15px, (100cqi - 286px) / 20.5);
+    }
+
+    .nn-markdownpoint-subtext {
+        font-size: min(12px, (100cqi - 286px) / 24.7);
+    }
+
+    .is-mobile .nn-markdownpoint-headline {
+        font-size: min(18px, (100cqi - 286px) / 20.5);
+    }
+
+    .is-mobile .nn-markdownpoint-subtext {
+        font-size: min(14px, (100cqi - 286px) / 24.7);
+    }
+}
+
+/* Medium panes drop the file and keep the slide, which leaves the text 188px less than the banner's
+   width: the strip's inline padding, its gap and the slide (128px) */
 @container (max-width: 580px) {
     .nn-markdownpoint-visual {
         width: 128px;
@@ -8448,6 +8442,14 @@ button.nn-youtube-button svg {
 
     .nn-markdownpoint-file {
         display: none;
+    }
+
+    .nn-markdownpoint-headline {
+        font-size: min(15px, (100cqi - 188px) / 20.5);
+    }
+
+    .nn-markdownpoint-subtext {
+        font-size: min(12px, (100cqi - 188px) / 24.7);
     }
 }
 
@@ -8460,6 +8462,14 @@ button.nn-youtube-button svg {
     .is-mobile .nn-markdownpoint-file {
         display: none;
     }
+
+    .is-mobile .nn-markdownpoint-headline {
+        font-size: min(18px, (100cqi - 188px) / 20.5);
+    }
+
+    .is-mobile .nn-markdownpoint-subtext {
+        font-size: min(14px, (100cqi - 188px) / 24.7);
+    }
 }
 
 /* Narrow panes, such as phones, drop the slide too and show only the three lines, each kept on one line,
@@ -8469,10 +8479,8 @@ button.nn-youtube-button svg {
         display: none;
     }
 
-    /* Where the banner is too narrow for the longest headline or subtext of any language, the text
-       shrinks with the banner instead of wrapping. The divisors are the widest translation of each line
-       in em (19.6em and 23.5em) plus 5% for other interface fonts, and 32px is the strip's inline
-       padding. The line heights stay those of the full-size text, which keeps the height fixed. */
+    /* The text shrinks with the same divisors as beside the slide, with the whole banner but the strip's
+       inline padding (32px) as its room, and never wraps, since a second line would change the height */
     .nn-markdownpoint-headline,
     .nn-markdownpoint-subtext {
         white-space: nowrap;
@@ -8480,22 +8488,18 @@ button.nn-youtube-button svg {
 
     .nn-markdownpoint-headline {
         font-size: min(15px, (100cqi - 32px) / 20.5);
-        line-height: calc(15px * 1.2);
     }
 
     .nn-markdownpoint-subtext {
         font-size: min(12px, (100cqi - 32px) / 24.7);
-        line-height: calc(12px * 1.35);
     }
 
     .is-mobile .nn-markdownpoint-headline {
         font-size: min(18px, (100cqi - 32px) / 20.5);
-        line-height: calc(18px * 1.2);
     }
 
     .is-mobile .nn-markdownpoint-subtext {
         font-size: min(14px, (100cqi - 32px) / 24.7);
-        line-height: calc(14px * 1.35);
     }
 }
 /* Source: src/styles/sections/settings-sponsor-button.css */
@@ -10066,6 +10070,16 @@ body.is-phone .notebook-navigator-android .nn-split-container {
 .mod-rtl .nn-file-name,
 .mod-rtl .nn-file-preview {
     text-align: right;
+}
+
+/* Group header parent folders keep their base direction reversed from the workspace, so their overflow
+   and ellipsis stay at the start of the path (list-group-headers.css). */
+.mod-rtl .nn-list-group-header-path-parents {
+    direction: ltr;
+}
+
+.mod-rtl .nn-list-group-header-path-parents-content {
+    direction: rtl;
 }
 
 /* Bidi-safe text runs */
