@@ -103,13 +103,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Inbox/章法.md",
+                "file": "ThinkBetter/Start Here.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "章法"
+              "title": "Start Here"
             }
           },
           {
@@ -288,9 +288,9 @@
   "active": "8df3e58259057ba6",
   "lastOpenFiles": [
     "书法 MOC.md",
+    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/章法.md",
     "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/Embedding.md",
     "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md",
     "ThinkBetter/Inbox/how to train your gpt.md",
