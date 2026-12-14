@@ -189,16 +189,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 2,
+          "line": 5,
           "ch": 1
         },
         "to": {
-          "line": 2,
+          "line": 5,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Start Here.md",
-      "updated": 1797218057253
+      "updated": 1797218070080
     },
     {
       "editorRange": {
@@ -367,6 +367,20 @@
       },
       "path": "ThinkBetter/Inbox/工具箱.md",
       "updated": 1797218054885
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 3,
+          "ch": 1
+        },
+        "to": {
+          "line": 3,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/工具箱🧰.md",
+      "updated": 1797218077990
     }
   ]
 }
