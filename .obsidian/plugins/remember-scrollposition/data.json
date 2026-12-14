@@ -189,16 +189,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 6,
+          "line": 2,
           "ch": 1
         },
         "to": {
-          "line": 6,
+          "line": 2,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Start Here.md",
-      "updated": 1796957894246
+      "updated": 1797218057253
     },
     {
       "editorRange": {
@@ -353,6 +353,20 @@
       },
       "path": "书法 MOC.md",
       "updated": 1796970682055
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/工具箱.md",
+      "updated": 1797218054885
     }
   ]
 }
