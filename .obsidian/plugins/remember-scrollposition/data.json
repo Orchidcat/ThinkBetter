@@ -381,6 +381,20 @@
       },
       "path": "ThinkBetter/Inbox/工具箱🧰.md",
       "updated": 1797218077990
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 4,
+          "ch": 1
+        },
+        "to": {
+          "line": 4,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/数学的六要素.md",
+      "updated": 1797313111490
     }
   ]
 }
