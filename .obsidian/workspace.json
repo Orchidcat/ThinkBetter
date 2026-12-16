@@ -8,127 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "69edc1eb332bd150",
+            "id": "6bd8377e8104c0d9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Start Here.md",
+                "file": "ThinkBetter/Inbox/svg在html中的应用.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Start Here"
-            }
-          },
-          {
-            "id": "3150137d9d1f21bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Inbox/AI.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "AI"
-            }
-          },
-          {
-            "id": "fd25ddd8ff66db59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Inbox/Attention.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Attention"
-            }
-          },
-          {
-            "id": "0a2bb8a5be9a730c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "RoPE 旋转位置编码"
-            }
-          },
-          {
-            "id": "b9f29f2460f3cee8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Inbox/how to train your gpt.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "how to train your gpt"
-            }
-          },
-          {
-            "id": "104cafa238094bdb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "When Everyone Knows That Everyone Knows"
-            }
-          },
-          {
-            "id": "8df3e58259057ba6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Books/_ MOC - Books.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "_ MOC - Books"
-            }
-          },
-          {
-            "id": "5102a6dcc676e1c4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Inbox/数学的六要素.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "数学的六要素"
+              "title": "svg在html中的应用"
             }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "vertical"
@@ -285,20 +179,22 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "5102a6dcc676e1c4",
+  "active": "6bd8377e8104c0d9",
   "lastOpenFiles": [
+    "ThinkBetter/Inbox/Attention.md",
+    "ThinkBetter/Inbox/svg在html中的应用.md",
+    "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
+    "ThinkBetter/Inbox/how to train your gpt.md",
+    "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
+    "ThinkBetter/Books/_ MOC - Books.md",
+    "ThinkBetter/Inbox/数学的六要素.md",
     "书法 MOC.md",
     "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/工具箱.md",
-    "ThinkBetter/Books/_ MOC - Books.md",
     "ThinkBetter/Inbox/章法.md",
-    "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md",
     "ThinkBetter/Inbox/Embedding.md",
     "ThinkBetter/Inbox/一个关于GPT如何工作的描述.md",
-    "ThinkBetter/Inbox/how to train your gpt.md",
     "ThinkBetter/Inbox/BPE Tokenizer.md",
-    "ThinkBetter/Inbox/RoPE 旋转位置编码.md",
-    "ThinkBetter/Inbox/Attention.md",
     "ThinkBetter/Inbox/AI.md",
     "ThinkBetter/Books/100种心智模型/框架.md",
     "Thinkbetter/Excalidraw/Drawing 2026-12-07 14.27.52.excalidraw.md",
@@ -325,8 +221,6 @@
     "Thinkbetter/Excalidraw/Book on a page/BoaP - How to Take Smart Notes.excalidraw",
     "Thinkbetter/Excalidraw/Book on a page/BoaP - Atomic Habits.excalidraw",
     "Thinkbetter/Excalidraw/Book on a page/BASB Book on a Page.excalidraw",
-    "Thinkbetter/Excalidraw/Book on a page/000 sketchNoting a Book on a Page.md",
-    "Thinkbetter/Excalidraw/键盘设计.excalidraw.md",
     "Thinkbetter/Excalidraw/wardley-mapping-canvas.excalidrawlib",
     "Thinkbetter/Excalidraw/Library",
     "Thinkbetter/Excalidraw/Img",

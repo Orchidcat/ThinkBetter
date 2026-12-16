@@ -395,6 +395,20 @@
       },
       "path": "ThinkBetter/Inbox/数学的六要素.md",
       "updated": 1797313111490
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 6,
+          "ch": 1
+        },
+        "to": {
+          "line": 6,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/svg在html中的应用.md",
+      "updated": 1797388326886
     }
   ]
 }
