@@ -11,12 +11,15 @@
             "id": "27297160bed4709a",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Thinkbetter/Excalidraw/Drawing 2026-12-16 13.29.40.excalidraw.md"
+                "file": "ThinkBetter/Start Here.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-16 13.29.40.excalidraw"
+              "icon": "lucide-file",
+              "title": "Start Here"
             }
           }
         ]
@@ -89,8 +92,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2d2416ff74756deb",
@@ -176,7 +178,7 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "27297160bed4709a",
+  "active": "7f2afe5921d40e4d",
   "lastOpenFiles": [
     "ThinkBetter/Excalidraw/Drawing 2026-12-16 13.29.40.excalidraw.md",
     "Thinkbetter/Excalidraw/Img/Possible Futures",
