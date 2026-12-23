@@ -100,4 +100,9 @@ Plane Along Path: This command creates a construction plane normal to an edge or
 Creates a 3D shape by rotating a 2D profile around a central axis. It’s the most efficient way to model circular or cylindrical symmetric parts such as shafts, pulleys, or vases.
 
 
+**Coil**
+
+This is a specialized feature used to create springs, threads, or spiral geometry. You define the coil by specifying its diameter, pitch (the distance between revolutions), height, and the cross-sectional shape of the wire.
+
+
 

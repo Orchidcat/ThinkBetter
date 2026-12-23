@@ -2,7 +2,9 @@
 
 [3D CAD Knurling Exercise 37](https://www.3dmechanism.com/post/3d-exercise-37)
 
-
+`E`
+thread 
+circle pattern
 
 
 
