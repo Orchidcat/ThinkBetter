@@ -4,6 +4,6 @@
 
 ```dataview
 list from #Exercise/fusion 
-sort file.cday.day desc
+sort file.name desc
 ```
 
