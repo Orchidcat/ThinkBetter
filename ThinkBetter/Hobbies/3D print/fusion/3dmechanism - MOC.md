@@ -4,7 +4,8 @@
 
 ```dataview
 list from #Exercise/fusion 
-sort file.name desc
+
+
 ```
 
 功能描述：
@@ -71,3 +72,8 @@ This is a construction tool used to create a new work plane. You use it to defin
 **Circular Pattern**  
 
 This is a powerful automation tool that duplicates a feature (like a hole or an extruded boss) or an entire body in a circular arrangement. You select the object to copy, specify the axis of rotation, and set the number of instances, ensuring all copies are perfectly spaced and aligned.
+
+
+**Sweep**
+
+This command creates a 3D solid by extruding a 2D closed profile sketch along a 2D or 3D path sketch. The unique feature of Sweep is that the closed profile can be tapered or twisted as it extrudes along its path, allowing for complex, curved geometry.

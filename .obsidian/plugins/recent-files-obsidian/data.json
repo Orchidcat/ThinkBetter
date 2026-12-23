@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "3dmechanism - MOC",
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md"
+    },
+    {
+      "basename": "3D Exercise 29",
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 29.md"
+    },
+    {
       "basename": "3D Exercise 28",
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 28.md"
     },
@@ -15,10 +23,6 @@
     {
       "basename": "3D Exercise 25",
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 25.md"
-    },
-    {
-      "basename": "3dmechanism - MOC",
-      "path": "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md"
     },
     {
       "basename": "3D Exercise 24",
@@ -195,10 +199,6 @@
     {
       "basename": "BPE Tokenizer",
       "path": "ThinkBetter/Inbox/BPE Tokenizer.md"
-    },
-    {
-      "basename": "AI",
-      "path": "ThinkBetter/Inbox/AI.md"
     }
   ],
   "omittedPaths": [],
