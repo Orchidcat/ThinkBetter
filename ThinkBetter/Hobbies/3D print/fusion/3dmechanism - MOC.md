@@ -25,6 +25,11 @@ This is useful for creating features that need to float or start deeper within a
 You define the offset distance first, and then the depth (Distance) of the actual extrusion.
 
 
+**Thin Extrude** (Thin Feature)
+
+This option, found within the standard Extrude command, is used to create a thin-walled solid from an open sketch profile (a line or a curve). Instead of creating a solid block, it generates a sheet-like feature with a specified thickness, making it ideal for features like ribs or fins.
+
+
 **Fillet**
 
 This command creates a smooth, rounded edge on a part by adding or removing material. You can choose a constant radius for a uniform curve or a variable radius for a curve that changes along the edge.
