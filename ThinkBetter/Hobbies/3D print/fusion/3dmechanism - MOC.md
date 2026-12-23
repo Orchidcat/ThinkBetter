@@ -36,3 +36,11 @@ The Hole command is a dedicated tool for creating various types of cylindrical c
 
 Shell
 This command is used to remove material from the interior of a solid body, creating a hollow part with a specific wall thickness. You can also select one or more faces to be removed, which creates an opening in the hollowed-out part. It's a very efficient way to design things like plastic casings, bottles, or enclosures that need to be hollow.
+
+
+Mirror
+The Mirror command is used to create a symmetrical copy of a feature, body, or component. It's a powerful tool for designing symmetrical parts, as you can model one half and then mirror it to create the other.
+
+
+Rib
+A Rib is a command used to create a thin-walled support feature that adds strength and rigidity to a part. It's often used to reinforce walls and prevent them from bending under load. You create a rib by sketching a single line (or multiple lines) that represents the path of the rib, and the command automatically creates the rib feature with a specified thickness.
