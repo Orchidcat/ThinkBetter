@@ -1,6 +1,6 @@
 #Exercise/fusion 
 
-
+[CAD CAM tutorial for beginners 2025 - Exercise 1](https://www.3dmechanism.com/post/3d-cad-for-beginners-exercise-1)
 
 `E`
 
