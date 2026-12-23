@@ -48,3 +48,8 @@ A Rib is a command used to create a thin-walled support feature that adds streng
 
 Pipe
 The Pipe command is a specialized feature used to create a cylindrical or tube-like body along a defined path (a sketch line, edge, or curve). It allows you to select a path and then define the section shape (circular, square, or triangular) and size, quickly generating a pipe or cable along the path without needing to sketch the profile and then use the Sweep command.
+
+
+Loft
+
+The Loft command creates a 3D shape by blending two or more sketch profiles (or a profile and a point) that are on different planes. Unlike Extrude, which works from a single profile in a single direction, Loft allows you to create complex, organic shapes that smoothly transition from one profile to another. You can use it to make objects like a vase that changes shape from its base to its top, or a boat hull that needs a constantly changing cross-section. You can also add "rails" or "centerlines" to guide the shape of the loft.
