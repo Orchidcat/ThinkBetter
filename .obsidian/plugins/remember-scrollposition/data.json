@@ -189,16 +189,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 6,
+          "line": 92,
           "ch": 1
         },
         "to": {
-          "line": 6,
+          "line": 92,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Start Here.md",
-      "updated": 1797986103706
+      "updated": 1797986158957
     },
     {
       "editorRange": {
@@ -437,6 +437,20 @@
       },
       "path": "ThinkBetter/人纪/时病本气篇.md",
       "updated": 1797924737498
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 3,
+          "ch": 1
+        },
+        "to": {
+          "line": 3,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/3dmechanism.md",
+      "updated": 1797986238056
     }
   ]
 }

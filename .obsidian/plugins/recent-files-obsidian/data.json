@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "3dmechanism",
+      "path": "ThinkBetter/Inbox/3dmechanism.md"
+    },
+    {
       "basename": "Start Here",
       "path": "ThinkBetter/Start Here.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Drawing 2026-11-13 14.17.17.excalidraw",
       "path": "Thinkbetter/Excalidraw/Drawing 2026-11-13 14.17.17.excalidraw.md"
-    },
-    {
-      "basename": "一句话的玩味",
-      "path": "ThinkBetter/Distill/一句话的玩味.md"
     }
   ],
   "omittedPaths": [],

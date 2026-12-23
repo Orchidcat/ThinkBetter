@@ -87,6 +87,11 @@
       "folder": "ThinkBetter/Hobbies/电路",
       "tag": "#电路",
       "pattern": ""
+    },
+    {
+      "folder": "ThinkBetter/Hobbies/3D print/fusion",
+      "tag": "#Exercise/fusion",
+      "pattern": ""
     }
   ],
   "use_regex_to_check_for_excluded_folder": true,
