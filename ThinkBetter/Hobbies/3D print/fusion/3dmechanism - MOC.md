@@ -32,3 +32,7 @@ This command creates a 3D object by rotating a 2D profile around a central axis.
 
 Hole 
 The Hole command is a dedicated tool for creating various types of cylindrical cuts. Unlike a simple extruded cut, it provides a streamlined interface for defining industry-standard holes, including simple, clearance, countersunk, and tapped (threaded) holes. It saves time and ensures accuracy by automatically handling the geometry and thread specifications. 
+
+
+Shell
+This command is used to remove material from the interior of a solid body, creating a hollow part with a specific wall thickness. You can also select one or more faces to be removed, which creates an opening in the hollowed-out part. It's a very efficient way to design things like plastic casings, bottles, or enclosures that need to be hollow.
