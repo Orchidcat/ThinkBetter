@@ -2,6 +2,9 @@
 
 [Master 3D CAD Sketches for Your Mechanical Product Development Process | Comprehensive Guide](https://www.3dmechanism.com/3dcadsketches)
 
+
+29、
+
 ```dataview
 list from #Exercise/fusion 
 
@@ -77,3 +80,10 @@ This is a powerful automation tool that duplicates a feature (like a hole or an 
 **Sweep**
 
 This command creates a 3D solid by extruding a 2D closed profile sketch along a 2D or 3D path sketch. The unique feature of Sweep is that the closed profile can be tapered or twisted as it extrudes along its path, allowing for complex, curved geometry.
+
+
+**Construction Geometry  构造几何**
+
+Plane Along Path: This command creates a construction plane normal to an edge or sketch profile. The plane is perpendicular to the path at the selected location and is crucial for creating the initial sketch profile needed for the Sweep command.
+
+沿路径平面 ：此命令创建垂直于边缘或草图轮廓的构造平面 。该平面在所选位置垂直于路径，对于创建“ 扫掠  ”命令所需的初始草图轮廓至关重要。
