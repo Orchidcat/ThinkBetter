@@ -441,16 +441,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 50,
+          "line": 54,
           "ch": 1
         },
         "to": {
-          "line": 50,
+          "line": 54,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
-      "updated": 1797994987854
+      "updated": 1797995855258
     },
     {
       "editorRange": {
@@ -563,6 +563,20 @@
       },
       "path": "ThinkBetter/Inbox/3D Exercise 15.md",
       "updated": 1797992703202
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 19.md",
+      "updated": 1797995858728
     }
   ]
 }
