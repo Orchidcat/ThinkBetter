@@ -3,7 +3,7 @@
 [Master 3D CAD Sketches for Your Mechanical Product Development Process | Comprehensive Guide](https://www.3dmechanism.com/3dcadsketches)
 
 
-29、
+29、30
 
 ```dataview
 list from #Exercise/fusion 
@@ -93,3 +93,6 @@ Plane Along Path: This command creates a construction plane normal to an edge or
 **Revolve**
 
 Creates a 3D shape by rotating a 2D profile around a central axis. It’s the most efficient way to model circular or cylindrical symmetric parts such as shafts, pulleys, or vases.
+
+
+

@@ -6,14 +6,9 @@
 
 `E`
 champer
-螺纹
+thread
 shell
-阵列
-offset plane
-
-
-
-
+**mirror**
 
 
 
