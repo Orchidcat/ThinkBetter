@@ -3,7 +3,8 @@
 [CAD Part Drawing Exercise 8 - Beginner Level](https://www.3dmechanism.com/post/3d-exercise-8)
 
 
-`E` 
+`E` 全圆角（full round fillet) `H`
+
 
 
 
