@@ -8,36 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "77a4a1b9362efa2b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 11.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "3D Exercise 11"
-            }
-          },
-          {
-            "id": "48601788133f0646",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 12.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "3D Exercise 12"
-            }
-          },
-          {
             "id": "1fa1d74cddbb3043",
             "type": "leaf",
             "state": {
@@ -53,22 +23,21 @@
             }
           },
           {
-            "id": "1f4ecf62d28492f1",
+            "id": "665ab76b17489580",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 16.md",
+                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 17.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "3D Exercise 16"
+              "title": "3D Exercise 17"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,11 +193,12 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "1f4ecf62d28492f1",
+  "active": "1fa1d74cddbb3043",
   "lastOpenFiles": [
-    "ThinkBetter/Sources/Pasted image 20261223102540.png",
-    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 16.md",
+    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 17.md",
     "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
+    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 16.md",
+    "ThinkBetter/Sources/Pasted image 20261223102540.png",
     "ThinkBetter/Inbox/3D Exercise 15.md",
     "ThinkBetter/Sources/Pasted image 20261223102400.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 14.md",
@@ -254,7 +224,6 @@
     "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/+Home.md",
     "ThinkBetter/Sources/Pasted image 20261223091400.png",
-    "ThinkBetter/Sources/Pasted image 20261223091245.png",
     "ThinkBetter/Inbox/未命名 14.md",
     "ThinkBetter/Inbox/3D Exercise.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 3.md",
