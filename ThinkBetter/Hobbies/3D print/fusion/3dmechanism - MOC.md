@@ -28,3 +28,7 @@ Similar to a fillet, a chamfer is also used to modify an edge, but instead of cr
 
 Revolve
 This command creates a 3D object by rotating a 2D profile around a central axis. It's the most efficient way to model parts that have circular or cylindrical symmetry, such as shafts, pulleys, or even complex shapes like vases. You simply draw half of the cross-section, and Revolve generates the full 3D shape.
+
+
+Hole 
+The Hole command is a dedicated tool for creating various types of cylindrical cuts. Unlike a simple extruded cut, it provides a streamlined interface for defining industry-standard holes, including simple, clearance, countersunk, and tapped (threaded) holes. It saves time and ensures accuracy by automatically handling the geometry and thread specifications. 
