@@ -5,6 +5,14 @@
       "path": "ThinkBetter/Start Here.md"
     },
     {
+      "basename": "时病本气篇",
+      "path": "ThinkBetter/人纪/时病本气篇.md"
+    },
+    {
+      "basename": "温病本气篇",
+      "path": "ThinkBetter/人纪/温病本气篇.md"
+    },
+    {
       "basename": "Drawing 2026-12-16 13.29.40.excalidraw",
       "path": "Thinkbetter/Excalidraw/Drawing 2026-12-16 13.29.40.excalidraw.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "一句话的玩味",
       "path": "ThinkBetter/Distill/一句话的玩味.md"
-    },
-    {
-      "basename": "BASB Book on a Page",
-      "path": "ThinkBetter/Excalidraw/Book on a page/BASB Book on a Page.excalidraw"
-    },
-    {
-      "basename": "BoaP - Atomic Habits",
-      "path": "ThinkBetter/Excalidraw/Book on a page/BoaP - Atomic Habits.excalidraw"
     }
   ],
   "omittedPaths": [],
