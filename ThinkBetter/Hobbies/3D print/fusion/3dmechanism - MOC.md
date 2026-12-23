@@ -87,3 +87,9 @@ This command creates a 3D solid by extruding a 2D closed profile sketch along a 
 Plane Along Path: This command creates a construction plane normal to an edge or sketch profile. The plane is perpendicular to the path at the selected location and is crucial for creating the initial sketch profile needed for the Sweep command.
 
 沿路径平面 ：此命令创建垂直于边缘或草图轮廓的构造平面 。该平面在所选位置垂直于路径，对于创建“ 扫掠  ”命令所需的初始草图轮廓至关重要。
+
+
+
+**Revolve**
+
+Creates a 3D shape by rotating a 2D profile around a central axis. It’s the most efficient way to model circular or cylindrical symmetric parts such as shafts, pulleys, or vases.
