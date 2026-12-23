@@ -53,3 +53,13 @@ The Pipe command is a specialized feature used to create a cylindrical or tube-l
 Loft
 
 The Loft command creates a 3D shape by blending two or more sketch profiles (or a profile and a point) that are on different planes. Unlike Extrude, which works from a single profile in a single direction, Loft allows you to create complex, organic shapes that smoothly transition from one profile to another. You can use it to make objects like a vase that changes shape from its base to its top, or a boat hull that needs a constantly changing cross-section. You can also add "rails" or "centerlines" to guide the shape of the loft.
+
+
+Plane Tangent to Face at Point
+
+This is a construction tool used to create a new work plane. You use it to define a plane that is tangent (just touching) to a curved surface (like a cylinder or sphere) and also passes through a specific point on that surface. This is essential for creating new sketches or features at precise locations on curved geometry.
+
+
+Circular Pattern  
+
+This is a powerful automation tool that duplicates a feature (like a hole or an extruded boss) or an entire body in a circular arrangement. You select the object to copy, specify the axis of rotation, and set the number of instances, ensuring all copies are perfectly spaced and aligned.
