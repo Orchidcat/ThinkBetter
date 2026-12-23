@@ -44,3 +44,7 @@ The Mirror command is used to create a symmetrical copy of a feature, body, or c
 
 Rib
 A Rib is a command used to create a thin-walled support feature that adds strength and rigidity to a part. It's often used to reinforce walls and prevent them from bending under load. You create a rib by sketching a single line (or multiple lines) that represents the path of the rib, and the command automatically creates the rib feature with a specified thickness.
+
+
+Pipe
+The Pipe command is a specialized feature used to create a cylindrical or tube-like body along a defined path (a sketch line, edge, or curve). It allows you to select a path and then define the section shape (circular, square, or triangular) and size, quickly generating a pipe or cable along the path without needing to sketch the profile and then use the Sweep command.
