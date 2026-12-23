@@ -1,16 +1,36 @@
 {
   "recentFiles": [
     {
+      "basename": "3dmechanism - MOC",
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md"
+    },
+    {
+      "basename": "3D Exercise 4",
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 4.md"
+    },
+    {
       "basename": "3D Exercise 7",
-      "path": "ThinkBetter/Inbox/3D Exercise 7.md"
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 7.md"
     },
     {
       "basename": "3D Exercise 6",
-      "path": "ThinkBetter/Inbox/3D Exercise 6.md"
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 6.md"
     },
     {
       "basename": "3D Exercise 5",
-      "path": "ThinkBetter/Inbox/3D Exercise 5.md"
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 5.md"
+    },
+    {
+      "basename": "_ MOC - Books",
+      "path": "ThinkBetter/Books/_ MOC - Books.md"
+    },
+    {
+      "basename": "Start Here",
+      "path": "ThinkBetter/Start Here.md"
+    },
+    {
+      "basename": "+Home",
+      "path": "ThinkBetter/Inbox/+Home.md"
     },
     {
       "basename": "未命名 14",
@@ -25,24 +45,12 @@
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 3.md"
     },
     {
-      "basename": "3D Exercise 4",
-      "path": "ThinkBetter/Inbox/3D Exercise 4.md"
-    },
-    {
       "basename": "3D Exercise 2",
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 2.md"
     },
     {
       "basename": "3D Exercise 1",
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 1.md"
-    },
-    {
-      "basename": "Start Here",
-      "path": "ThinkBetter/Start Here.md"
-    },
-    {
-      "basename": "3dmechanism - MOC",
-      "path": "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md"
     },
     {
       "basename": "时病本气篇",
@@ -75,10 +83,6 @@
     {
       "basename": "When Everyone Knows That Everyone Knows",
       "path": "ThinkBetter/Books/When Everyone Knows That Everyone Knows.md"
-    },
-    {
-      "basename": "_ MOC - Books",
-      "path": "ThinkBetter/Books/_ MOC - Books.md"
     },
     {
       "basename": "数学的六要素",
@@ -195,10 +199,6 @@
     {
       "basename": "医学衷中参西录",
       "path": "ThinkBetter/人纪/医学衷中参西录.md"
-    },
-    {
-      "basename": "001 @MOC中医",
-      "path": "ThinkBetter/人纪/001 @MOC中医.md"
     }
   ],
   "omittedPaths": [],
