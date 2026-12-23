@@ -7,3 +7,24 @@ list from #Exercise/fusion
 sort file.name desc
 ```
 
+功能描述：
+Extrude
+
+This is the most fundamental command for turning a 2D sketch into a 3D solid. You take a sketch profile and either push it out to add material (a "join" operation) or push it in to remove material (a "cut" operation). It's the most common way to start building a 3D part.
+
+
+Fillet
+
+This command creates a smooth, rounded edge on a part by adding or removing material. You can choose a constant radius for a uniform curve or a variable radius for a curve that changes along the edge.
+
+
+Full Round Fillet
+This is a specific type of fillet that automatically creates a fully rounded edge between three adjacent faces. You simply select the two side faces and the middle face, and Fusion 360 creates a perfect round without you having to input a radius.
+
+
+Chamfer
+Similar to a fillet, a chamfer is also used to modify an edge, but instead of creating a rounded curve, it creates a flat, angled surface. It's often used for aesthetics or to break a sharp corner. You can define the chamfer by a distance and an angle, or by two equal or unequal distances.
+
+
+Revolve
+This command creates a 3D object by rotating a 2D profile around a central axis. It's the most efficient way to model parts that have circular or cylindrical symmetry, such as shafts, pulleys, or even complex shapes like vases. You simply draw half of the cross-section, and Revolve generates the full 3D shape.
