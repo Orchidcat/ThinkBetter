@@ -19,6 +19,7 @@
 
 
 29、30、41、45、46
+曲面 ：50
 
 ```dataview
 list from #Exercise/fusion 
@@ -132,6 +133,28 @@ Creates a 3D shape by rotating a 2D profile around a central axis. It’s the mo
 **Coil**
 
 This is a specialized feature used to create springs, threads, or spiral geometry. You define the coil by specifying its diameter, pitch (the distance between revolutions), height, and the cross-sectional shape of the wire.
+
+
+
+
+#### surface
+
+**surface loft**
+定义： 在两个或多个草图轮廓或平面面之间创建平滑的过渡形状。  
+工作原理： 可以把它想象成在一排肋骨上拉伸一层布料。你可以选择起始轮廓、终轮廓以及任何导轨来控制中间的形状。 
+最适合： 复杂、有机的形状，其几何形状从一端逐渐变化到另一端（例如船体或吸尘器手柄）。
+
+Surface Patch
+
+Surface Revolve
+
+Surface Stitch
+
+Surface Thicken
+
+Cross-sectional
+
+ Sketch Project (Project to Surface/Plane)
 
 
 
