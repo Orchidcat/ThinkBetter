@@ -22,9 +22,9 @@
 
 曲面 ：50,57（带壳）
 
-铁皮：
+钣金：71
 
-练习：68（连接件），69，70，71
+练习：68（连接件），69，70，
 
 ```dataview
 list from #Exercise/fusion 
@@ -268,7 +268,7 @@ Sketch Project (**Project to Surface/Plane**)
 
 
 
-#### Metal
+#### 钣金
 
 **Sheet Metal Extrude (Base Flange)**
 定义： 大多数钣金零件的起点。它将草图轮廓变成特定厚度的平板。 
@@ -288,3 +288,7 @@ Sketch Project (**Project to Surface/Plane**)
 注意： 不要将此与“创建平面图案”混淆。Unfold 是用来建模的;平面图案用于制造 。
 
 **Refold**
+定义： “展开”工具的合作伙伴。它会把零件重新按回 3D 弯曲的形状。 
+操作方式： 在展开模式下切完复杂孔后，点击 “ 重新折叠 ”。墙壁会重新弯曲，你的切割完美地绕过了角落。 
+最佳用途： 完成交叉弯折操作后返回完成后的视图。
+
