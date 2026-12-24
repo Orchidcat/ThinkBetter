@@ -22,6 +22,8 @@
 
 曲面 ：50,57（带壳）
 
+练习：68（连接件）
+
 ```dataview
 list from #Exercise/fusion 
 
