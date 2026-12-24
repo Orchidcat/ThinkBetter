@@ -111,6 +111,14 @@ The Pipe command is a specialized feature used to create a cylindrical or tube-l
 最适合： 复杂的把手、飞机机身，或造型化的家具腿，形状自上而下变化。
 
 
+**Combine**
+定义： 执行实体体之间的布尔运算（连接、切割、交集）。  
+运作方式：
+连接： 将两个独立的实体粘合成一个整体（例如，合并镜像半部分）。
+切割： 用一个身体从另一个身体上去除材料（像饼干模一样）。
+交集： 仅保留两个物体重叠的体积。  最佳用途： 将镜像左右侧面合并为单一部分，或从方块中切割出复杂的形状。
+
+
 **Plane Tangent to Face at Point**
 
 This is a construction tool used to create a new work plane. You use it to define a plane that is tangent (just touching) to a curved surface (like a cylinder or sphere) and also passes through a specific point on that surface. This is essential for creating new sketches or features at precise locations on curved geometry.
