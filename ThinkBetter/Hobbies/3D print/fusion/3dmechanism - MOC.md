@@ -29,7 +29,10 @@ list from #Exercise/fusion
 功能描述：
 **Extrude**
 
-This is the most fundamental command for turning a 2D sketch into a 3D solid. You take a sketch profile and either push it out to add material (a "join" operation) or push it in to remove material (a "cut" operation). It's the most common way to start building a 3D part.
+挤压  是通过赋予二维草图深度将二维草图转换为三维物体的过程。
+功能： 它沿垂直于草图平面的直线投射封闭的二维轮廓 。
+结果： 创建棱柱形形状（如方块、圆柱体或孔洞）。
+用途： 可用于从现有实体中添加  材料（Cut Expressude）。移除  材料（Boss/Base Expressude）或
 
 **Extrude with Offset**
 
@@ -55,11 +58,19 @@ This is a specific type of fillet that automatically creates a fully rounded edg
 
 
 **Chamfer**
-Similar to a fillet, a chamfer is also used to modify an edge, but instead of creating a rounded curve, it creates a flat, angled surface. It's often used for aesthetics or to break a sharp corner. You can define the chamfer by a distance and an angle, or by two equal or unequal distances.
+倒角  是一种制造和设计细节，用于在锋利的边缘或角位上形成直线、斜角切割。
+功能： 它去除材料，使两面相接处形成斜边 。
+结果： 用斜面替换锐角。
+为什么使用它：可制造性： 简化组装过程，防止螺纹或内部结构损坏。
+美学： 呈现简洁、现代的外观。
+安全性： 去除尖锐的弯道，提升操控性。
 
 
 **Revolve**
-This command creates a 3D object by rotating a 2D profile around a central axis. It's the most efficient way to model parts that have circular or cylindrical symmetry, such as shafts, pulleys, or even complex shapes like vases. You simply draw half of the cross-section, and Revolve generates the full 3D shape.
+旋转  是一种用于创建具有旋转对称形状的特征。
+功能： 它将一个二维剖面沿指定的旋转轴（ 直线）沿圆形路径扫动。  
+结果： 创建旋转形状，如锥形、球体、环形环面，或典型的车削部件，如车轴、滑轮和瓶子。
+使用方式： 你可以旋转完整 360º ，或指定部分角度。
 
 
 **Hole** 
@@ -71,7 +82,10 @@ This command is used to remove material from the interior of a solid body, creat
 
 
 **Mirror**
-The Mirror command is used to create a symmetrical copy of a feature, body, or component. It's a powerful tool for designing symmetrical parts, as you can model one half and then mirror it to create the other.
+镜像  命令是一种用于生成特征或整件对称副本的图案创建工具。
+功能： 它在指定的平面  或平面上复制选定的特征、面或实体。
+结果： 创建一个新的、完全相同的特征或实体，与原始物体的真实镜像相符，保持对称性并节省大量建模时间。
+用途： 适用于具有双侧对称性的部件，即只建模物体的一半或四分之一。
 
 
 **Rib**
