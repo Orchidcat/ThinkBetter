@@ -176,7 +176,10 @@ This is a specialized feature used to create springs, threads, or spiral geometr
 
 
 
- Sketch Project (**Project to Surface/Plane**)
 
+Sketch Project (**Project to Surface/Plane**)
+定义： 取存在于三维空间其他位置的几何体（实体、边缘、轮廓），并将其“投射”到当前活动草图平面上。  
+操作方式： 按键盘上的 P （快捷键）。这会将参考几何体锁定在你的草图中。如果原始 3D 实体发生变化，投影草图会自动更新。 
+最佳用途： 参考 3D 对象的边缘，这样你就可以构建一个完全匹配该对象的新特征，而无需重新绘制。
 
 
