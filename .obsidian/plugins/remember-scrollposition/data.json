@@ -875,16 +875,30 @@
     {
       "editorRange": {
         "from": {
-          "line": 17,
+          "line": 1,
           "ch": 1
         },
         "to": {
-          "line": 17,
+          "line": 1,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 46.md",
-      "updated": 1798076114251
+      "updated": 1798076654519
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 9,
+          "ch": 1
+        },
+        "to": {
+          "line": 9,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 47.md",
+      "updated": 1798076683439
     }
   ]
 }
