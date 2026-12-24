@@ -18,8 +18,8 @@
 
 
 
-29、30、41、45、46、52（开始有重量衡量），**54**，55
-曲面 ：50
+29、30、41、45、46、52（开始有重量衡量），**54**，55，58
+曲面 ：50,57（带壳）
 
 ```dataview
 list from #Exercise/fusion 
@@ -93,7 +93,11 @@ The Hole command is a dedicated tool for creating various types of cylindrical c
 
 
 **Rib**
-A Rib is a command used to create a thin-walled support feature that adds strength and rigidity to a part. It's often used to reinforce walls and prevent them from bending under load. You create a rib by sketching a single line (or multiple lines) that represents the path of the rib, and the command automatically creates the rib feature with a specified thickness.
+定义： 专门设计用于制造薄的支撑墙（加劲板）或“腹板”以加固零件。  
+运作方式：
+魔法： 与 Extrude 不同，你不需要  封闭形状（比如矩形）。你只需要画一条连接两面墙的开放线 。
+动作： 肋纹工具会自动把那条线延伸到实体墙面，然后用材料填满空间。  
+最佳用途： 在塑料外壳的支架或内部支撑上添加三角形加劲肋，无需绘制复杂几何形状。
 
 
 **Pipe**
@@ -161,6 +165,14 @@ Creates a 3D shape by rotating a 2D profile around a central axis. It’s the mo
 定义：“ 原始”工具，能瞬间制造出完美且坚实的球。  
 运作方式： 你不需要画任何草图。您只需点击球体工具，选择一个平面，点击一个中心点，然后输入直径。 
 最适合： 滚珠轴承、接头或装饰用耳尖。
+
+
+
+**Draft**
+定义： 将零件的垂直面倾斜，使其不完全呈 90 度角。  
+工作原理： 你选择一个“中性平面”（通常是零件底部）和你想要倾斜的面。你给它一个小角度（例如 2°）。 为什么要使用它？ 如果你设计一个要在模具中制造的零件（塑料注塑 ）， 你必须  有一个拔模角。如果墙面完全笔直，零件会因为摩擦或吸力卡在金属模具里。Draft 让它很容易弹出来。
+
+
 
 
 **Offset Plane (Construction)**
