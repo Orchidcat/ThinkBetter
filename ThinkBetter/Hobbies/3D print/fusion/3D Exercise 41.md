@@ -9,6 +9,7 @@ fillet
 hole 
 loft
 
+为什么没用用到loft，或者说这里的mirror是如何做到过渡效果的。
 
 
 
