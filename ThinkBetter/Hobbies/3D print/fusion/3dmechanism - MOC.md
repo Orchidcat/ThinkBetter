@@ -3,6 +3,29 @@
 [Master 3D CAD Sketches for Your Mechanical Product Development Process | Comprehensive Guide](https://www.3dmechanism.com/3dcadsketches)
 
 
+
+最佳实践：
+- 原点放在零件中心（对齐方便）
+- 默认z轴朝上
+- 共享原点让装配时零件自动吸附
+
+草图：约束先于尺寸，保持简单
+- 相加约束，再加尺寸
+- 完全约束再拉伸（线条变黑
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
 29、30、41、45
 
 ```dataview
