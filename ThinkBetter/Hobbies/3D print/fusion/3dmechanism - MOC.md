@@ -3,7 +3,7 @@
 [Master 3D CAD Sketches for Your Mechanical Product Development Process | Comprehensive Guide](https://www.3dmechanism.com/3dcadsketches)
 
 
-29、30
+29、30、41
 
 ```dataview
 list from #Exercise/fusion 
