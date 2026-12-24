@@ -983,6 +983,34 @@
       },
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 55.md",
       "updated": 1798080528832
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 59.md",
+      "updated": 1798081358213
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 3,
+          "ch": 1
+        },
+        "to": {
+          "line": 3,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 60.md",
+      "updated": 1798081442783
     }
   ]
 }
