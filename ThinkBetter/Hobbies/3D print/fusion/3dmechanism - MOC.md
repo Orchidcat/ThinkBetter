@@ -18,7 +18,7 @@
 
 
 
-29、30、41、45、46、52（开始有重量衡量），**54**
+29、30、41、45、46、52（开始有重量衡量），**54**，55
 曲面 ：50
 
 ```dataview
@@ -50,8 +50,9 @@ This option, found within the standard Extrude command, is used to create a thin
 
 
 **Fillet**
-
-This command creates a smooth, rounded edge on a part by adding or removing material. You can choose a constant radius for a uniform curve or a variable radius for a curve that changes along the edge.
+定义： 圆润面交接处的锐利边缘。  
+工作原理： 你选择边缘，Fusion 应用一个半径来平滑过渡。 
+最佳用途： 加强两个连接形状之间的连接（比如手柄与杯子相接处），并去除尖锐的角位。
 
 
 **Full Round Fillet**
@@ -79,7 +80,9 @@ The Hole command is a dedicated tool for creating various types of cylindrical c
 
 
 **Shell**
-This command is used to remove material from the interior of a solid body, creating a hollow part with a specific wall thickness. You can also select one or more faces to be removed, which creates an opening in the hollowed-out part. It's a very efficient way to design things like plastic casings, bottles, or enclosures that need to be hollow.
+定义： 掏空实心躯体，留下薄壁。  
+玩法是这样的： 你从一个实心格挡（或实心扫击）开始。你选择想要“去除”的面（比如杯子顶部），并设置壁厚。Fusion 360 会自动把内部掏出来。 
+最佳用途： 将实体形状加工成容器、瓶子或空心管道系统。
 
 
 **Mirror**
@@ -120,7 +123,11 @@ This is a construction tool used to create a new work plane. You use it to defin
 
 **Sweep**
 
-This command creates a 3D solid by extruding a 2D closed profile sketch along a 2D or 3D path sketch. The unique feature of Sweep is that the closed profile can be tapered or twisted as it extrudes along its path, allowing for complex, curved geometry.
+定义： 沿特定曲线路径挤出草图轮廓。  
+工作原理： 你需要两张草图：
+轮廓： 您想要挤出的形状（例如，圆形）。
+路径： 形状所遵循的直线或曲线（例如 S 曲线）。Fusion 将圆圈沿 S 形曲线拖动，形成一个弯曲的管子。 
+最适合  ：电线、电缆、弯曲管道、回形针或符合人体工学的手柄。
 
 
 **Construction Geometry  构造几何**
