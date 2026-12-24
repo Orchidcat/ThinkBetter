@@ -18,7 +18,7 @@
 
 
 
-29、30、41、45、46
+29、30、41、45、46、52（开始有重量衡量）
 曲面 ：50
 
 ```dataview
@@ -109,7 +109,11 @@ This is a construction tool used to create a new work plane. You use it to defin
 
 **Circular Pattern**  
 
-This is a powerful automation tool that duplicates a feature (like a hole or an extruded boss) or an entire body in a circular arrangement. You select the object to copy, specify the axis of rotation, and set the number of instances, ensuring all copies are perfectly spaced and aligned.
+定义： 围绕中心轴以圆形排列复制特征、实体或面。  
+工作原理： 你不是对一个轮辐进行 5 次建模，而是只模拟一次。然后，选择该特征，选择一个中心轴（比如轮子的中心），然后输入“5”。聚变则让另外四个线条间距完美。 
+最适合： 制作轮子、齿轮、淋浴头孔或带螺栓圈的法兰。
+
+
 
 
 **Sweep**
@@ -132,8 +136,15 @@ Creates a 3D shape by rotating a 2D profile around a central axis. It’s the mo
 
 **Coil**
 
-This is a specialized feature used to create springs, threads, or spiral geometry. You define the coil by specifying its diameter, pitch (the distance between revolutions), height, and the cross-sectional shape of the wire.
+定义： 创建一个弹簧状或螺旋形的原始实体。  
+工作原理： 这是一个自动的“扫描”。你定义直径、转数（转数）和高度。Fusion 会自动生成螺旋，无需你手动绘制复杂路径。 
+最适合： 建模压缩弹簧、非标准尺寸的定制螺纹，或加热元件。
 
+
+**Emboss**
+定义： 将草图轮廓抬高或凹陷到面上，即使该面是弯曲的。  
+工作原理： 与直线移动的拉伸不同，Emboss 会像贴纸一样“包裹”你的草图到表面，然后再推入或推出。  
+最佳用途： 将徽标或文字放置在曲面上（如圆柱上的文字），或在圆形手柄上创建握持图案。
 
 
 
