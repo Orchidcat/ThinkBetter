@@ -99,7 +99,9 @@ The Pipe command is a specialized feature used to create a cylindrical or tube-l
 
 **Loft**
 
-The Loft command creates a 3D shape by blending two or more sketch profiles (or a profile and a point) that are on different planes. Unlike Extrude, which works from a single profile in a single direction, Loft allows you to create complex, organic shapes that smoothly transition from one profile to another. You can use it to make objects like a vase that changes shape from its base to its top, or a boat hull that needs a constantly changing cross-section. You can also add "rails" or "centerlines" to guide the shape of the loft.
+定义： 创建一个实体，在两个或多个不同形状（轮廓）之间平滑过渡。  
+工作原理： 与 Extrude 不同（Extrude 只是拉直一个形状），Loft 会融合各种形状。你可以先在底部做一个方形，然后把它抬高到顶部的圆形。Fusion 计算中间的平滑过渡。 
+最适合： 复杂的把手、飞机机身，或造型化的家具腿，形状自上而下变化。
 
 
 **Plane Tangent to Face at Point**
@@ -145,6 +147,20 @@ Creates a 3D shape by rotating a 2D profile around a central axis. It’s the mo
 定义： 将草图轮廓抬高或凹陷到面上，即使该面是弯曲的。  
 工作原理： 与直线移动的拉伸不同，Emboss 会像贴纸一样“包裹”你的草图到表面，然后再推入或推出。  
 最佳用途： 将徽标或文字放置在曲面上（如圆柱上的文字），或在圆形手柄上创建握持图案。
+
+
+
+**Sphere**
+定义：“ 原始”工具，能瞬间制造出完美且坚实的球。  
+运作方式： 你不需要画任何草图。您只需点击球体工具，选择一个平面，点击一个中心点，然后输入直径。 
+最适合： 滚珠轴承、接头或装饰用耳尖。
+
+
+**Offset Plane (Construction)**
+定义： 创建一个与现有面或标准平面在特定距离下平行的新草图平面。  
+工作原理： 把默认的顶部、前方和右平面想象成一张张纸。偏移平面让你可以在三维空间的任意位置创建一张新的“浮动纸张”。你选择一个参考点（比如地板），然后拖动箭头上方以定义这个新平面的位置（例如，50mm 高）。
+
+
 
 
 
