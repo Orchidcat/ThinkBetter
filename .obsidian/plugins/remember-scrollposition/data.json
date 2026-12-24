@@ -833,16 +833,44 @@
     {
       "editorRange": {
         "from": {
-          "line": 5,
+          "line": 1,
           "ch": 1
         },
         "to": {
-          "line": 5,
+          "line": 1,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 43.md",
-      "updated": 1798074606038
+      "updated": 1798074773969
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 1,
+          "ch": 1
+        },
+        "to": {
+          "line": 1,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 44.md",
+      "updated": 1798074898724
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 16,
+          "ch": 1
+        },
+        "to": {
+          "line": 16,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 45.md",
+      "updated": 1798075090130
     }
   ]
 }

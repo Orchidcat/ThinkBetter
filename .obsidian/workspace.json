@@ -66,9 +66,39 @@
               "icon": "lucide-file",
               "title": "3D Exercise 43"
             }
+          },
+          {
+            "id": "1bc63d7c2cd52136",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 44.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "3D Exercise 44"
+            }
+          },
+          {
+            "id": "41acafd7394e363f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 45.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "3D Exercise 45"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -224,10 +254,14 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "79bb583e6c1dd5d9",
+  "active": "41acafd7394e363f",
   "lastOpenFiles": [
-    "ThinkBetter/Sources/Pasted image 20261224091007.png",
+    "ThinkBetter/Sources/Pasted image 20261224091709.png",
+    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 44.md",
+    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 45.md",
+    "ThinkBetter/Sources/Pasted image 20261224091336.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 43.md",
+    "ThinkBetter/Sources/Pasted image 20261224091007.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 42.md",
     "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
     "ThinkBetter/Sources/Pasted image 20261224085250.png",
@@ -249,9 +283,7 @@
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 35.md",
     "ThinkBetter/Sources/Pasted image 20261223144745.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 34.md",
-    "ThinkBetter/Sources/Pasted image 20261223144139.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 32.md",
-    "ThinkBetter/Sources/Pasted image 20261223143713.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 31.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 30.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 28.md",
@@ -260,8 +292,6 @@
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 25.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 24.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 23.md",
-    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 22.md",
-    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 21.md",
     "ThinkBetter/Hobbies/3D print/fusion",
     "Thinkbetter/Excalidraw/Img/Possible Futures",
     "Thinkbetter/Excalidraw/Book on a page/BASB Book on a Page.excalidraw",
