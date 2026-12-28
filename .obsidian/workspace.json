@@ -58,17 +58,17 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 77.md",
+                "file": "ThinkBetter/Start Here.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "3D Exercise 77"
+              "title": "Start Here"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -224,8 +224,9 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "5c29240fe842725f",
+  "active": "b843ef2cc1938703",
   "lastOpenFiles": [
+    "ThinkBetter/Start Here.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 77.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 76.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 75.md",
@@ -257,7 +258,6 @@
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 62.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 60.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 61.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/写作.md",
     "ThinkBetter/Work/SQL Server TOC.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 59.md",
