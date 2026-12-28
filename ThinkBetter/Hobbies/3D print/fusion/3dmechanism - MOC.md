@@ -3,6 +3,15 @@
 [Master 3D CAD Sketches for Your Mechanical Product Development Process | Comprehensive Guide](https://www.3dmechanism.com/3dcadsketches)
 
 
+基准 → 主体毛坯 → 主要切除 → 功能孔槽 → 加强筋/凸台 → 阵列/镜像 → 圆角倒角 → 检查
+- 基准组：原点、基准面、中心线、对称面；
+- 主体组：底板、立板、筒体、弯管主体；
+- 功能组：安装孔、定位销孔、槽、键槽、配合面；
+- 加强组：筋板、凸台、翻边；
+- 过渡组：圆角、倒角、拔模；
+- 重复组：阵列孔、镜像特征、对称结构。
+
+
 
 最佳实践：
 - 原点放在零件中心（对齐方便）
