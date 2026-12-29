@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
+                "file": "ThinkBetter/Books/_ MOC - Books.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "3dmechanism - MOC"
+              "title": "_ MOC - Books"
             }
           },
           {
@@ -98,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -167,7 +167,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 502.4949836730957,
+    "width": 200,
     "collapsed": true
   },
   "right": {
@@ -254,13 +254,14 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "e5ca1ebd7c58533d",
+  "active": "b843ef2cc1938703",
   "lastOpenFiles": [
-    "ThinkBetter/Inbox/如何建模.md",
+    "ThinkBetter/Start Here.md",
     "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
+    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 36.md",
+    "ThinkBetter/Inbox/如何建模.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 76.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 75.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 77.md",
     "ThinkBetter/Sources/Pasted image 20261224154158.png",
     "ThinkBetter/Sources/Pasted image 20261224145415.png",
@@ -271,7 +272,6 @@
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 72.md",
     "ThinkBetter/Sources/Pasted image 20261224142245.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 71.md",
-    "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 36.md",
     "ThinkBetter/Sources/Pasted image 20261224142126.png",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 70.md",
     "ThinkBetter/Sources/Pasted image 20261224141623.png",
