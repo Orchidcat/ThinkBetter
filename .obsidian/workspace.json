@@ -98,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -254,10 +254,10 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "e5ca1ebd7c58533d",
+  "active": "b9007c209d51788f",
   "lastOpenFiles": [
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Inbox/如何建模.md",
+    "ThinkBetter/Start Here.md",
     "ThinkBetter/Books/a mind for Numbers.md",
     "ThinkBetter/Books/_ MOC - Books.md",
     "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
