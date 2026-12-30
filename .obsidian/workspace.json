@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ThinkBetter/Books/_ MOC - Books.md",
+                "file": "ThinkBetter/Start Here.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "_ MOC - Books"
+              "title": "Start Here"
             }
           },
           {
@@ -98,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -254,14 +254,14 @@
       "remember-scrollposition:Scroll active file to saved position": false
     }
   },
-  "active": "b843ef2cc1938703",
+  "active": "e5ca1ebd7c58533d",
   "lastOpenFiles": [
+    "ThinkBetter/Start Here.md",
+    "ThinkBetter/Inbox/如何建模.md",
     "ThinkBetter/Books/a mind for Numbers.md",
     "ThinkBetter/Books/_ MOC - Books.md",
-    "ThinkBetter/Start Here.md",
     "ThinkBetter/Hobbies/3D print/fusion/3dmechanism - MOC.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 36.md",
-    "ThinkBetter/Inbox/如何建模.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 76.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 75.md",
     "ThinkBetter/Hobbies/3D print/fusion/3D Exercise 77.md",
