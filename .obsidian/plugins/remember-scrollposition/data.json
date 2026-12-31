@@ -189,16 +189,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 6,
+          "line": 5,
           "ch": 1
         },
         "to": {
-          "line": 6,
+          "line": 5,
           "ch": 1
         }
       },
       "path": "ThinkBetter/Start Here.md",
-      "updated": 1798684453995
+      "updated": 1798684500059
     },
     {
       "editorRange": {
@@ -343,16 +343,16 @@
     {
       "editorRange": {
         "from": {
-          "line": 27,
+          "line": 98,
           "ch": 1
         },
         "to": {
-          "line": 27,
+          "line": 98,
           "ch": 1
         }
       },
       "path": "书法 MOC.md",
-      "updated": 1797302377463
+      "updated": 1798684525783
     },
     {
       "editorRange": {
@@ -1151,6 +1151,20 @@
       },
       "path": "ThinkBetter/Inbox/如何建模.md",
       "updated": 1798440952627
+    },
+    {
+      "editorRange": {
+        "from": {
+          "line": 24,
+          "ch": 1
+        },
+        "to": {
+          "line": 24,
+          "ch": 1
+        }
+      },
+      "path": "ThinkBetter/Inbox/赵孟頫的笔法怎样很快吃透学透.md",
+      "updated": 1798684793837
     }
   ]
 }
